@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the original paper."
+title: "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Minghao
+repository-code: "https://github.com/StaryMoon/RDT-1B-Unofficial"
+license: MIT
+preferred-citation:
+  type: article
+  title: "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation"
+  authors:
+    - family-names: Liu
+      given-names: Songming
+    - family-names: Wu
+      given-names: Lingxuan
+    - family-names: Li
+      given-names: Bangguo
+    - family-names: Tan
+      given-names: Hengkai
+    - family-names: Chen
+      given-names: Huayu
+    - family-names: Wang
+      given-names: Zhengyi
+    - family-names: Xu
+      given-names: Ke
+    - family-names: Su
+      given-names: Hang
+    - family-names: Zhu
+      given-names: Jun
+  journal: "arXiv preprint arXiv:2410.07864"
+  year: 2024
+  url: "https://arxiv.org/abs/2410.07864"
